@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Home Resort - Luxury Experience Awaits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Floating Background Objects -->
+    <div class="floating-bg">
+        <div class="float-object circle"></div>
+        <div class="float-object square"></div>
+        <div class="float-object triangle"></div>
+        <div class="float-object circle small"></div>
+        <div class="float-object diamond"></div>
+        <div class="float-object hexagon"></div>
+        <div class="float-object circle medium"></div>
+        <div class="float-object square small"></div>
+        <div class="float-object star"></div>
+        <div class="float-object circle large"></div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏝️</span>
+                <span class="logo-text">Holiday Home</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                <li><a href="#marriage" class="nav-link">Marriage Halls</a></li>
+                <li><a href="#movies" class="nav-link">Movies</a></li>
+                <li><a href="#dining" class="nav-link">Dining</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="book-now-btn glow-btn" id="mainBookBtn">
+                <span>Book Now</span>
+                <div class="btn-glow"></div>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600') center/cover;">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="word">Welcome</span>
+                        <span class="word">to</span>
+                        <span class="word">Holiday Home</span>
+                    </h1>
+                    <p class="hero-subtitle">Your Ultimate Luxury Escape</p>
+                    <button class="hero-cta ripple-btn">Explore More</button>
+                </div>
+            </div>
+            <div class="hero-slide" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1600') center/cover;">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="word">Luxury</span>
+                        <span class="word">Redefined</span>
+                    </h1>
+                    <p class="hero-subtitle">Experience Unmatched Elegance</p>
+                    <button class="hero-cta ripple-btn">Discover Now</button>
+                </div>
+            </div>
+            <div class="hero-slide" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600') center/cover;">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="word">Create</span>
+                        <span class="word">Memories</span>
+                    </h1>
+                    <p class="hero-subtitle">Moments That Last Forever</p>
+                    <button class="hero-cta ripple-btn">Book Your Stay</button>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev">‹</button>
+            <div class="slider-dots"></div>
+            <button class="slider-btn next">›</button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Quick Features -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">🏊</div>
+                    <h3>Infinity Pool</h3>
+                    <p>Crystal clear waters</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💒</div>
+                    <h3>Grand Halls</h3>
+                    <p>Perfect for events</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🎬</div>
+                    <h3>Private Theater</h3>
+                    <p>Premium cinema</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🍽️</div>
+                    <h3>Fine Dining</h3>
+                    <p>World-class cuisine</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💆</div>
+                    <h3>Luxury Spa</h3>
+                    <p>Complete wellness</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🏖️</div>
+                    <h3>Private Beach</h3>
+                    <p>Exclusive access</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title reveal-text">About Holiday Home Resort</h2>
+                    <p>Nestled in the heart of tropical Holiday Home, Holiday Home Resort offers an unparalleled luxury experience. With over 25 years of excellence, we've been creating unforgettable memories for our guests.</p>
+                    <p>From lavish rooms to world-class amenities, every detail is crafted to perfection. Whether you're planning a romantic getaway, a grand wedding, or a relaxing vacation, we provide everything you need under one roof.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="200">0</div>
+                            <div class="stat-label">Luxury Rooms</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50000">0</div>
+                            <div class="stat-label">Happy Guests</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="25">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800" alt="Resort">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title reveal-text">Luxury Accommodations</h2>
+                <p class="section-subtitle">Find your perfect room</p>
+            </div>
+            
+            <!-- Rooms Filter -->
+            <div class="rooms-filter">
+                <button class="filter-btn active" data-filter="all">All Rooms</button>
+                <button class="filter-btn" data-filter="deluxe">Deluxe</button>
+                <button class="filter-btn" data-filter="suite">Suites</button>
+                <button class="filter-btn" data-filter="villa">Villas</button>
+            </div>
+
+            <div class="rooms-grid">
+                <!-- Deluxe Room -->
+                <div class="room-card" data-category="deluxe" data-tilt>
+                    <div class="room-image" style="background: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800') center/cover;">
+                        <div class="room-badge">Popular</div>
+                        <div class="room-overlay">
+                            <button class="quick-view-btn" onclick="openRoomDetails('deluxe')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Ocean View</h3>
+                        <div class="room-rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(248 reviews)</span>
+                        </div>
+                        <p>Spacious room with stunning ocean views and modern amenities</p>
+                        <div class="room-features">
+                            <span>🛏️ King Bed</span>
+                            <span>👥 2 Guests</span>
+                            <span>📏 45m²</span>
+                            <span>🌊 Ocean View</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">₹8,999</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <button class="room-book-btn shine-btn" onclick="openBooking('room', 'Deluxe Ocean View')">
+                                <span>Book Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Presidential Suite -->
+                <div class="room-card" data-category="suite" data-tilt>
+                    <div class="room-image" style="background: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800') center/cover;">
+                        <div class="room-badge premium">Premium</div>
+                        <div class="room-overlay">
+                            <button class="quick-view-btn" onclick="openRoomDetails('suite')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Presidential Suite</h3>
+                        <div class="room-rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(189 reviews)</span>
+                        </div>
+                        <p>Ultimate luxury with private pool and butler service</p>
+                        <div class="room-features">
+                            <span>🛏️ 2 Bedrooms</span>
+                            <span>👥 4 Guests</span>
+                            <span>📏 120m²</span>
+                            <span>🏊 Private Pool</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">₹24,999</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <button class="room-book-btn shine-btn" onclick="openBooking('room', 'Presidential Suite')">
+                                <span>Book Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Garden Villa -->
+                <div class="room-card" data-category="villa" data-tilt>
+                    <div class="room-image" style="background: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800') center/cover;">
+                        <div class="room-badge">Special</div>
+                        <div class="room-overlay">
+                            <button class="quick-view-btn" onclick="openRoomDetails('villa')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Garden Villa</h3>
+                        <div class="room-rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(156 reviews)</span>
+                        </div>
+                        <p>Private villa surrounded by lush tropical gardens</p>
+                        <div class="room-features">
+                            <span>🛏️ 3 Bedrooms</span>
+                            <span>👥 6 Guests</span>
+                            <span>📏 180m²</span>
+                            <span>🌳 Garden</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">₹18,999</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <button class="room-book-btn shine-btn" onclick="openBooking('room', 'Garden Villa')">
+                                <span>Book Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beach Front Room -->
+                <div class="room-card" data-category="deluxe" data-tilt>
+                    <div class="room-image" style="background: url('https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800') center/cover;">
+                        <div class="room-badge">New</div>
+                        <div class="room-overlay">
+                            <button class="quick-view-btn" onclick="openRoomDetails('beach')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Beach Front Deluxe</h3>
+                        <div class="room-rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(203 reviews)</span>
+                        </div>
+                        <p>Direct beach access with panoramic sunset views</p>
+                        <div class="room-features">
+                            <span>🛏️ King Bed</span>
+                            <span>👥 2 Guests</span>
+                            <span>📏 50m²</span>
+                            <span>🏖️ Beach View</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">₹12,999</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <button class="room-book-btn shine-btn" onclick="openBooking('room', 'Beach Front Deluxe')">
+                                <span>Book Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Suite -->
+                <div class="room-card" data-category="suite" data-tilt>
+                    <div class="room-image" style="background: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800') center/cover;">
+                        <div class="room-badge">Family</div>
+                        <div class="room-overlay">
+                            <button class="quick-view-btn" onclick="openRoomDetails('family')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Family Suite</h3>
+                        <div class="room-rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(175 reviews)</span>
+                        </div>
+                        <p>Perfect for families with connecting rooms</p>
+                        <div class="room-features">
+                            <span>🛏️ 2 Bedrooms</span>
+                            <span>👥 5 Guests</span>
+                            <span>📏 90m²</span>
+                            <span>👨‍👩‍👧‍👦 Family</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">₹15,999</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <button class="room-book-btn shine-btn" onclick="openBooking('room', 'Family Suite')">
+                                <span>Book Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Penthouse Villa -->
+                <div class="room-card" data-category="villa" data-tilt>
+                    <div class="room-image" style="background: url('https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=800') center/cover;">
+                        <div class="room-badge premium">Exclusive</div>
+                        <div class="room-overlay">
+                            <button class="quick-view-btn" onclick="openRoomDetails('penthouse')">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Penthouse Villa</h3>
+                        <div class="room-rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(142 reviews)</span>
+                        </div>
+                        <p>Rooftop villa with 360° panoramic views</p>
+                        <div class="room-features">
+                            <span>🛏️ 4 Bedrooms</span>
+                            <span>👥 8 Guests</span>
+                            <span>📏 250m²</span>
+                            <span>🌅 Rooftop</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">₹35,999</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <button class="room-book-btn shine-btn" onclick="openBooking('room', 'Penthouse Villa')">
+                                <span>Book Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marriage Halls Section -->
+    <section id="marriage" class="marriage-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title reveal-text">Grand Marriage Halls</h2>
+                <p class="section-subtitle">Celebrate your special moments</p>
+            </div>
+
+            <div class="marriage-grid">
+                <!-- Royal Ballroom -->
+                <div class="marriage-card hover-lift">
+                    <div class="marriage-image" style="background: url('https://images.unsplash.com/photo-1519167758481-83f29da8c2b0?w=800') center/cover;">
+                        <div class="marriage-overlay">
+                            <button class="view-details-btn" onclick="openHallDetails('royal')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="marriage-content">
+                        <h3>Royal Ballroom</h3>
+                        <div class="marriage-features">
+                            <div class="feature-item">
+                                <span class="feature-icon">👥</span>
+                                <div>
+                                    <strong>Capacity</strong>
+                                    <p>Up to 1000 guests</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">📏</span>
+                                <div>
+                                    <strong>Area</strong>
+                                    <p>15,000 sq ft</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">✨</span>
+                                <div>
+                                    <strong>Features</strong>
+                                    <p>LED walls, Stage, AC</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="marriage-description">Elegant ballroom with crystal chandeliers and state-of-the-art audio-visual equipment</p>
+                        <div class="marriage-footer">
+                            <div class="marriage-price">Starting at ₹2,50,000</div>
+                            <button class="marriage-book-btn wave-btn" onclick="openBooking('hall', 'Royal Ballroom')">
+                                <span>Book Hall</span>
+                                <div class="wave"></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Garden Lawn -->
+                <div class="marriage-card hover-lift">
+                    <div class="marriage-image" style="background: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800') center/cover;">
+                        <div class="marriage-overlay">
+                            <button class="view-details-btn" onclick="openHallDetails('garden')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="marriage-content">
+                        <h3>Holiday Home Garden Lawn</h3>
+                        <div class="marriage-features">
+                            <div class="feature-item">
+                                <span class="feature-icon">👥</span>
+                                <div>
+                                    <strong>Capacity</strong>
+                                    <p>Up to 800 guests</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">📏</span>
+                                <div>
+                                    <strong>Area</strong>
+                                    <p>12,000 sq ft</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">🌳</span>
+                                <div>
+                                    <strong>Features</strong>
+                                    <p>Open air, Garden, Pool</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="marriage-description">Stunning outdoor venue with lush greenery and infinity pool backdrop</p>
+                        <div class="marriage-footer">
+                            <div class="marriage-price">Starting at ₹1,80,000</div>
+                            <button class="marriage-book-btn wave-btn" onclick="openBooking('hall', 'Holiday Home Garden Lawn')">
+                                <span>Book Hall</span>
+                                <div class="wave"></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beach Pavilion -->
+                <div class="marriage-card hover-lift">
+                    <div class="marriage-image" style="background: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800') center/cover;">
+                        <div class="marriage-overlay">
+                            <button class="view-details-btn" onclick="openHallDetails('beach')">View Details</button>
+                        </div>
+                    </div>
+                    <div class="marriage-content">
+                        <h3>Sunset Beach Pavilion</h3>
+                        <div class="marriage-features">
+                            <div class="feature-item">
+                                <span class="feature-icon">👥</span>
+                                <div>
+                                    <strong>Capacity</strong>
+                                    <p>Up to 500 guests</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">📏</span>
+                                <div>
+                                    <strong>Area</strong>
+                                    <p>8,000 sq ft</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">🏖️</span>
+                                <div>
+                                    <strong>Features</strong>
+                                    <p>Beach, Sunset, Waves</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="marriage-description">Romantic beachside setting perfect for destination weddings</p>
+                        <div class="marriage-footer">
+                            <div class="marriage-price">Starting at ₹3,20,000</div>
+                            <button class="marriage-book-btn wave-btn" onclick="openBooking('hall', 'Sunset Beach Pavilion')">
+                                <span>Book Hall</span>
+                                <div class="wave"></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section id="movies" class="movies-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title reveal-text">Private Cinema Experience</h2>
+                <p class="section-subtitle">Now showing at Holiday Home Theater</p>
+            </div>
+
+            <div class="movies-filter">
+                <button class="filter-btn active" data-movie-filter="now-showing">Now Showing</button>
+                <button class="filter-btn" data-movie-filter="upcoming">Coming Soon</button>
+            </div>
+
+            <div class="movies-grid">
+                <!-- Movie 1 -->
+                <div class="movie-card" data-movie-category="now-showing">
+                    <div class="movie-poster" style="background: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=600') center/cover;">
+                        <div class="movie-rating">⭐ 8.5</div>
+                        <div class="movie-overlay">
+                            <button class="movie-play-btn">▶ Watch Trailer</button>
+                        </div>
+                    </div>
+                    <div class="movie-content">
+                        <h3>The Grand Adventure</h3>
+                        <div class="movie-meta">
+                            <span class="movie-genre">Action</span>
+                            <span class="movie-duration">2h 30m</span>
+                            <span class="movie-language">English</span>
+                        </div>
+                        <p class="movie-description">An epic journey of courage and discovery</p>
+                        <div class="movie-showtimes">
+                            <div class="showtime-label">Showtimes:</div>
+                            <div class="showtime-slots">
+                                <button class="showtime-btn">2:00 PM</button>
+                                <button class="showtime-btn">5:30 PM</button>
+                                <button class="showtime-btn">9:00 PM</button>
+                            </div>
+                        </div>
+                        <button class="movie-book-btn glow-btn" onclick="openBooking('movie', 'The Grand Adventure')">
+                            <span>Book Seats</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Movie 2 -->
+                <div class="movie-card" data-movie-category="now-showing">
+                    <div class="movie-poster" style="background: url('https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=600') center/cover;">
+                        <div class="movie-rating">⭐ 9.2</div>
+                        <div class="movie-overlay">
+                            <button class="movie-play-btn">▶ Watch Trailer</button>
+                        </div>
+                    </div>
+                    <div class="movie-content">
+                        <h3>Romantic Holiday Home</h3>
+                        <div class="movie-meta">
+                            <span class="movie-genre">Romance</span>
+                            <span class="movie-duration">2h 15m</span>
+                            <span class="movie-language">Hindi</span>
+                        </div>
+                        <p class="movie-description">A heartwarming tale of love and destiny</p>
+                        <div class="movie-showtimes">
+                            <div class="showtime-label">Showtimes:</div>
+                            <div class="showtime-slots">
+                                <button class="showtime-btn">1:30 PM</button>
+                                <button class="showtime-btn">4:30 PM</button>
+                                <button class="showtime-btn">7:30 PM</button>
+                            </div>
+                        </div>
+                        <button class="movie-book-btn glow-btn" onclick="openBooking('movie', 'Romantic Holiday Home')">
+                            <span>Book Seats</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Movie 3 -->
+                <div class="movie-card" data-movie-category="now-showing">
+                    <div class="movie-poster" style="background: url('https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=600') center/cover;">
+                        <div class="movie-rating">⭐ 8.8</div>
+                        <div class="movie-overlay">
+                            <button class="movie-play-btn">▶ Watch Trailer</button>
+                        </div>
+                    </div>
+                    <div class="movie-content">
+                        <h3>Mystery Island</h3>
+                        <div class="movie-meta">
+                            <span class="movie-genre">Thriller</span>
+                            <span class="movie-duration">2h 45m</span>
+                            <span class="movie-language">English</span>
+                        </div>
+                        <p class="movie-description">Uncover secrets in a suspenseful thriller</p>
+                        <div class="movie-showtimes">
+                            <div class="showtime-label">Showtimes:</div>
+                            <div class="showtime-slots">
+                                <button class="showtime-btn">3:00 PM</button>
+                                <button class="showtime-btn">6:30 PM</button>
+                                <button class="showtime-btn">10:00 PM</button>
+                            </div>
+                        </div>
+                        <button class="movie-book-btn glow-btn" onclick="openBooking('movie', 'Mystery Island')">
+                            <span>Book Seats</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Upcoming Movie 1 -->
+                <div class="movie-card" data-movie-category="upcoming" style="display: none;">
+                    <div class="movie-poster" style="background: url('https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600') center/cover;">
+                        <div class="movie-badge">Coming Soon</div>
+                    </div>
+                    <div class="movie-content">
+                        <h3>Space Odyssey 2025</h3>
+                        <div class="movie-meta">
+                            <span class="movie-genre">Sci-Fi</span>
+                            <span class="movie-duration">2h 50m</span>
+                            <span class="movie-language">English</span>
+                        </div>
+                        <p class="movie-description">Journey beyond the stars</p>
+                        <div class="release-date">Releasing: December 15, 2025</div>
+                        <button class="movie-notify-btn">Notify Me</button>
+                    </div>
+                </div>
+
+                <!-- Upcoming Movie 2 -->
+                <div class="movie-card" data-movie-category="upcoming" style="display: none;">
+                    <div class="movie-poster" style="background: url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600') center/cover;">
+                        <div class="movie-badge">Coming Soon</div>
+                    </div>
+                    <div class="movie-content">
+                        <h3>Comedy Nights</h3>
+                        <div class="movie-meta">
+                            <span class="movie-genre">Comedy</span>
+                            <span class="movie-duration">2h 10m</span>
+                            <span class="movie-language">Hindi</span>
+                        </div>
+                        <p class="movie-description">Laughter guaranteed entertainment</p>
+                        <div class="release-date">Releasing: December 20, 2025</div>
+                        <button class="movie-notify-btn">Notify Me</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section -->
+    <section id="dining" class="dining-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title reveal-text">Culinary Excellence</h2>
+                <p class="section-subtitle">World-class dining experiences</p>
+            </div>
+
+            <div class="dining-grid">
+                <!-- Restaurant 1 -->
+                <div class="dining-card magnetic-card">
+                    <div class="dining-image" style="background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800') center/cover;">
+                        <div class="dining-overlay">
+                            <button class="view-menu-btn">View Menu</button>
+                        </div>
+                    </div>
+                    <div class="dining-content">
+                        <div class="dining-icon">🍽️</div>
+                        <h3>The Grand Restaurant</h3>
+                        <div class="dining-cuisine">International Cuisine</div>
+                        <p>Michelin-starred fine dining with panoramic ocean views</p>
+                        <div class="dining-features">
+                            <span>👨‍🍳 Celebrity Chef</span>
+                            <span>🕐 6 AM - 11 PM</span>
+                            <span>👥 150 Seats</span>
+                        </div>
+                        <div class="dining-footer">
+                            <div class="dining-price">₹3,500 per person</div>
+                            <button class="dining-book-btn shine-btn" onclick="openBooking('dining', 'The Grand Restaurant')">
+                                <span>Book Table</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant 2 -->
+                <div class="dining-card magnetic-card">
+                    <div class="dining-image" style="background: url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=800') center/cover;">
+                        <div class="dining-overlay">
+                            <button class="view-menu-btn">View Menu</button>
+                        </div>
+                    </div>
+                    <div class="dining-content">
+                        <div class="dining-icon">🍕</div>
+                        <h3>Beachside Bistro</h3>
+                        <div class="dining-cuisine">Mediterranean & Italian</div>
+                        <p>Casual dining with fresh seafood and Italian classics</p>
+                        <div class="dining-features">
+                            <span>🏖️ Beach View</span>
+                            <span>🕐 12 PM - 12 AM</span>
+                            <span>👥 80 Seats</span>
+                        </div>
+                        <div class="dining-footer">
+                            <div class="dining-price">₹2,200 per person</div>
+                            <button class="dining-book-btn shine-btn" onclick="openBooking('dining', 'Beachside Bistro')">
+                                <span>Book Table</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant 3 -->
+                <div class="dining-card magnetic-card">
+                    <div class="dining-image" style="background: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800') center/cover;">
+                        <div class="dining-overlay">
+                            <button class="view-menu-btn">View Menu</button>
+                        </div>
+                    </div>
+                    <div class="dining-content">
+                        <div class="dining-icon">🍛</div>
+                        <h3>Spice Garden</h3>
+                        <div class="dining-cuisine">Indian & Asian Fusion</div>
+                        <p>Authentic regional flavors with modern presentation</p>
+                        <div class="dining-features">
+                            <span>🌶️ Authentic</span>
+                            <span>🕐 7 AM - 11 PM</span>
+                            <span>👥 100 Seats</span>
+                        </div>
+                        <div class="dining-footer">
+                            <div class="dining-price">₹1,800 per person</div>
+                            <button class="dining-book-btn shine-btn" onclick="openBooking('dining', 'Spice Garden')">
+                                <span>Book Table</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant 4 -->
+                <div class="dining-card magnetic-card">
+                    <div class="dining-image" style="background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800') center/cover;">
+                        <div class="dining-overlay">
+                            <button class="view-menu-btn">View Menu</button>
+                        </div>
+                    </div>
+                    <div class="dining-content">
+                        <div class="dining-icon">🍹</div>
+                        <h3>Sunset Lounge</h3>
+                        <div class="dining-cuisine">Bar & Cocktails</div>
+                        <p>Premium cocktails and light bites with live music</p>
+                        <div class="dining-features">
+                            <span>🎵 Live Music</span>
+                            <span>🕐 5 PM - 2 AM</span>
+                            <span>👥 60 Seats</span>
+                        </div>
+                        <div class="dining-footer">
+                            <div class="dining-price">₹1,500 per person</div>
+                            <button class="dining-book-btn shine-btn" onclick="openBooking('dining', 'Sunset Lounge')">
+                                <span>Book Table</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title reveal-text">Visual Journey</h2>
+                <p class="section-subtitle">Explore our Holiday Home</p>
+            </div>
+
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-gallery-filter="all">All</button>
+                <button class="filter-btn" data-gallery-filter="pool">Pool</button>
+                <button class="filter-btn" data-gallery-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-gallery-filter="events">Events</button>
+                <button class="filter-btn" data-gallery-filter="dining">Dining</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item zoom-effect" data-gallery-category="pool" style="background: url('https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Infinity Pool</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-effect" data-gallery-category="rooms" style="background: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Presidential Suite</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-effect" data-gallery-category="events" style="background: url('https://images.unsplash.com/photo-1519167758481-83f29da8c2b0?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Grand Ballroom</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-effect" data-gallery-category="dining" style="background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Fine Dining</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-effect" data-gallery-category="pool" style="background: url('https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Pool Deck</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-effect" data-gallery-category="rooms" style="background: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Ocean View Room</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-effect" data-gallery-category="events" style="background: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Garden Wedding</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-effect" data-gallery-category="dining" style="background: url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=800') center/cover;">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <p class="gallery-caption">Beachside Dining</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title reveal-text">Get in Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card pulse-card">
+                        <div class="contact-icon">📍</div>
+                        <h4>Visit Us</h4>
+                        <p>123 Holiday Home Avenue<br>Tropical Island, TH 456789</p>
+                    </div>
+                    <div class="contact-card pulse-card">
+                        <div class="contact-icon">📞</div>
+                        <h4>Call Us</h4>
+                        <p>+91 98765 43210<br>+91 98765 43211</p>
+                    </div>
+                    <div class="contact-card pulse-card">
+                        <div class="contact-icon">✉️</div>
+                        <h4>Email Us</h4>
+                        <p>info@Holiday Homeresort.com<br>bookings@Holiday Homeresort.com</p>
+                    </div>
+                    <div class="contact-card pulse-card">
+                        <div class="contact-icon">🕐</div>
+                        <h4>Reception Hours</h4>
+                        <p>24/7 Available<br>Always at your service</p>
+                    </div>
+                </div>
+
+                <form class="contact-form animated-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required class="form-input">
+                            <div class="input-underline"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required class="form-input">
+                            <div class="input-underline"></div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required class="form-input">
+                            <div class="input-underline"></div>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-input" required>
+                                <option value="">Select Service</option>
+                                <option value="room">Room Booking</option>
+                                <option value="hall">Marriage Hall</option>
+                                <option value="dining">Dining Reservation</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                            <div class="input-underline"></div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required class="form-input"></textarea>
+                        <div class="input-underline"></div>
+                    </div>
+                    <button type="submit" class="submit-btn wave-btn">
+                        <span>Send Message</span>
+                        <div class="wave"></div>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Map -->
+            <div class="map-container hover-lift">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648718453!2d-73.98784368459395!3d40.74844097932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635959425485!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Holiday Home Resort</h3>
+                    <p>Your ultimate luxury destination for unforgettable experiences</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Instagram</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">YouTube</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#marriage">Marriage Halls</a></li>
+                        <li><a href="#movies">Movies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#dining">Dining</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Activities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Holiday Home Resort. All rights reserved. | Designed with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Unified Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content scale-in">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle">Complete Your Booking</h2>
+            <form class="booking-form" id="bookingForm">
+                <input type="hidden" id="bookingType">
+                <input type="hidden" id="bookingItem">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required class="form-input">
+                        <div class="input-underline"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required class="form-input">
+                        <div class="input-underline"></div>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required class="form-input">
+                        <div class="input-underline"></div>
+                    </div>
+                    <div class="form-group" id="guestsField">
+                        <input type="number" min="1" placeholder="Number of Guests" required class="form-input">
+                        <div class="input-underline"></div>
+                    </div>
+                </div>
+                
+                <div class="form-row" id="dateFields">
+                    <div class="form-group">
+                        <label class="form-label">Check-in / Event Date</label>
+                        <input type="date" required class="form-input">
+                        <div class="input-underline"></div>
+                    </div>
+                    <div class="form-group" id="checkoutField">
+                        <label class="form-label">Check-out Date</label>
+                        <input type="date" required class="form-input">
+                        <div class="input-underline"></div>
+                    </div>
+                </div>
+                
+                <div class="form-group" id="showtimeField" style="display: none;">
+                    <label class="form-label">Select Showtime</label>
+                    <select class="form-input" id="showtimeSelect">
+                        <option value="">Select showtime</option>
+                    </select>
+                    <div class="input-underline"></div>
+                </div>
+                
+                <div class="form-group">
+                    <textarea rows="3" placeholder="Special Requests (Optional)" class="form-input"></textarea>
+                    <div class="input-underline"></div>
+                </div>
+                
+                <div class="booking-summary" id="bookingSummary">
+                    <!-- Dynamic summary will be inserted here -->
+                </div>
+                
+                <button type="submit" class="submit-btn wave-btn">
+                    <span>Confirm Booking</span>
+                    <div class="wave"></div>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top bounce-btn" id="scrollTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
